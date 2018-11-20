@@ -7,3 +7,5 @@ On HISAT2, GRCz11 tests for Tbx1 and Nkx2.5, a strange bug came up. It appears t
                        R: Calls: colnames<-
                        R: Execution halted
 ```
+
+It turns out Dr. Hill knows about this bug...this happens when there are no peaks.
